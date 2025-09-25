@@ -1,0 +1,88 @@
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #333;
+}
+
+.noNotifications {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  background: white;
+  padding: 1rem;
+  margin-bottom: 10px;
+  border-left: 5px solid #1890ff;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s;
+}
+
+.item:hover {
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.read {
+  opacity: 0.6;
+  border-left-color: #aaa;
+}
+
+.unread {
+  font-weight: 500;
+  border-left-color: #ff4d4f;
+}
+
+.info {
+  max-width: 75%;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.readBtn {
+  background: #52c41a;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.readBtn:hover {
+  background: #389e0d;
+}
+
+.deleteBtn {
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.deleteBtn:hover {
+  background: #cf1322;
+}
